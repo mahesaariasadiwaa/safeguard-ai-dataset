@@ -1,0 +1,70 @@
+{
+  "model_file": "models/model_final_v2.joblib",
+  "core_module": "inference/safeguard_core.py",
+  "labels": [
+    "HELMET",
+    "NO_HELMET"
+  ],
+  "preprocessing": {
+    "roi_size": 128,
+    "grayscale": true,
+    "clahe": true,
+    "clahe_clip": 2.0,
+    "clahe_tile": 8,
+    "hog": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        16,
+        16
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys"
+    },
+    "lbp": {
+      "P": 8,
+      "R": 1,
+      "method": "uniform",
+      "grid": [
+        4,
+        4
+      ]
+    }
+  },
+  "knn_params": {
+    "K": 1,
+    "metric": "manhattan",
+    "weights": "uniform"
+  },
+  "n_features_selected": 928,
+  "label_mapping": {
+    "helm_benar": {
+      "model_label": "HELMET",
+      "ui_category": "HELMET"
+    },
+    "tanpa_helm": {
+      "model_label": "NO_HELMET",
+      "ui_category": "NO_HELMET"
+    },
+    "topi_biasa": {
+      "model_label": "NO_HELMET",
+      "ui_category": "TOPI BIASA"
+    },
+    "helm_dipegang": {
+      "model_label": "NO_HELMET",
+      "ui_category": "NO_HELMET"
+    },
+    "helm_dekat_kepala": {
+      "model_label": "NO_HELMET",
+      "ui_category": "NO_HELMET"
+    },
+    "helm_salah_posisi": {
+      "model_label": "NO_HELMET",
+      "ui_category": "NO_HELMET"
+    }
+  },
+  "score_note": "vote_ratio bukan probabilitas terkalibrasi",
+  "scope": "Klasifikasi ROI kepala 2 kelas. Lokalisasi kepala otomatis belum divalidasi."
+}

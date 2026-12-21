@@ -1,0 +1,64 @@
+{
+  "name": "SAFEGUARD AI Model 3 (Hybrid: HOG+LBP + Facial Landmark -> GA -> KNN)",
+  "built_at": "2026-11-30T13:00:17",
+  "selected_configs": {
+    "C_lama": "L_hyb_none",
+    "C_netral": "N_hyb_none"
+  },
+  "frozen_json_hash": "08bbcfe105e9",
+  "labels": [
+    "HELMET",
+    "NO_HELMET"
+  ],
+  "files": {
+    "C_lama": "models/model_C_lama.joblib",
+    "C_netral": "models/model_C_netral.joblib",
+    "face_landmarker": "models/face_landmarker.task",
+    "geometry_median": "models/geometry_median.npy"
+  },
+  "dims": {
+    "visual_C_lama": 1924,
+    "visual_C_netral": 836,
+    "geometry": 34
+  },
+  "n_features_selected": {
+    "C_lama": 933,
+    "C_netral": 353
+  },
+  "roi_ratios": {
+    "L": [
+      -0.3215674585218996,
+      -0.48416285248126684,
+      1.3390466169299124,
+      0.44770125919179116
+    ],
+    "N": [
+      -0.25977611134847317,
+      -0.5084671940415764,
+      1.3127108702548393,
+      1.0786196762422362
+    ]
+  },
+  "roi_ratios_from_train_photos": 176,
+  "frame_size": [
+    640,
+    480
+  ],
+  "scope": "Klasifikasi HELMET/NO_HELMET. Tanpa wajah/landmark -> TIDAK TERDETEKSI (tidak pernah otomatis HELMET).",
+  "notes": [
+    "C-lama di inference adalah PERKIRAAN: ROI diturunkan dari rasio median bbox lama terhadap kotak wajah (anotasi lama manual tidak ada di webcam).",
+    "Dilatih pada data satu subjek (dua orang tidak terpetakan); generalisasi ke pekerja lain BELUM terbukti.",
+    "vote_ratio bukan probabilitas terkalibrasi."
+  ],
+  "versions": {
+    "python_colab": "3.13.18",
+    "python_docker": "3.12",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scikit-image": "0.25.2",
+    "joblib": "1.6.0",
+    "mediapipe": "1.2.3",
+    "opencv": "5.0.0"
+  }
+}
