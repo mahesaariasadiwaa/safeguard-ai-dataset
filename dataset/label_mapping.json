@@ -1,0 +1,29 @@
+{
+  "mapping": {
+    "helm_benar": {
+      "model_label": "HELMET",
+      "ui_category": "HELMET"
+    },
+    "tanpa_helm": {
+      "model_label": "NO_HELMET",
+      "ui_category": "NO_HELMET"
+    },
+    "topi_biasa": {
+      "model_label": "NO_HELMET",
+      "ui_category": "TOPI BIASA"
+    },
+    "helm_dipegang": {
+      "model_label": "NO_HELMET",
+      "ui_category": "NO_HELMET"
+    },
+    "helm_dekat_kepala": {
+      "model_label": "NO_HELMET",
+      "ui_category": "NO_HELMET"
+    },
+    "helm_salah_posisi": {
+      "model_label": "NO_HELMET",
+      "ui_category": "NO_HELMET"
+    }
+  },
+  "catatan": "Model 2 kelas (HELMET, NO_HELMET). ui_category hanya tampilan. Status tambahan sistem: TIDAK TERDETEKSI / PERLU PEMERIKSAAN."
+}

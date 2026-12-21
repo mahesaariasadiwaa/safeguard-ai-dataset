@@ -1,0 +1,601 @@
+filename,condition,label,ui_category,person,session,split
+P01_S01_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S01_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S01,train
+P01_S02_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S02_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S02,train
+P01_S03_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S03_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S03,train
+P01_S04_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S04_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S04,train
+P01_S05_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S05_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S05,train
+P01_S06_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S06_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S06,train
+P01_S07_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S07_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S07,train
+P01_S08_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S08_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S08,val
+P01_S09_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S09_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S09,val
+P01_S10_helm_benar_0001.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0002.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0003.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0004.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0005.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0006.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0007.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0008.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0009.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0010.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0011.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0012.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0013.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0014.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0015.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0016.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0017.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0018.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0019.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S10_helm_benar_0020.jpg,helm_benar,HELMET,HELMET,P01,S10,test
+P01_S01_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S01_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S01,train
+P01_S02_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S02_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S02,train
+P01_S03_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S03_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S03,train
+P01_S04_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S04_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S04,train
+P01_S05_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S05_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S05,train
+P01_S06_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S06_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S06,train
+P01_S07_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S07_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S07,train
+P01_S08_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S08_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S08,val
+P01_S09_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S09_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S09,val
+P01_S10_tanpa_helm_0001.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0002.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0003.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0004.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0005.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0006.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0007.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0008.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0009.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0010.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0011.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0012.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0013.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0014.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0015.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0016.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0017.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0018.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0019.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S10_tanpa_helm_0020.jpg,tanpa_helm,NO_HELMET,NO_HELMET,P01,S10,test
+P01_S01_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S01_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S01,train
+P01_S02_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S02_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S02,train
+P01_S03_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S03_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S03,train
+P01_S04_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S04_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S04,train
+P01_S05_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S05_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S05,train
+P01_S06_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S06_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S06,train
+P01_S07_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S07_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S07,train
+P01_S08_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S08_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S08,val
+P01_S09_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S09_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S09,val
+P01_S10_topi_biasa_0001.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0002.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0003.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0004.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0005.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0006.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0007.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0008.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0009.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0010.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0011.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0012.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0013.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0014.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0015.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0016.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0017.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0018.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0019.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test
+P01_S10_topi_biasa_0020.jpg,topi_biasa,NO_HELMET,TOPI BIASA,P01,S10,test

@@ -1,0 +1,5 @@
+{
+  "train": "kalibrasi rasio perluasan kotak (B1/B2) dan pelatihan detektor kepala (B3)",
+  "val": "PEMILIHAN konfigurasi (cascade B1, ambang B3, metode terbaik). K KNN sudah dipilih di eksperimen kedua memakai val -> val optimis",
+  "test": "PELAPORAN saja. Test lama pernah dibuka beberapa kali -> bukan test independen"
+}
